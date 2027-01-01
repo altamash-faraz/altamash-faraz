@@ -98,18 +98,6 @@ B.Tech Computer Engineering graduate (2026) from **SVKM's Institute of Technolog
 - **C Training** — Spoken Tutorial Project, IIT Bombay (Dec 2023, 75%)
 - **Git for Beginners**, **Complete Bootstrap & React Bootcamp**, **CSS & JavaScript Crash Course** — Udemy
 
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=altamash-faraz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=altamash-faraz&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ### Let's Connect
 
