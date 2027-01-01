@@ -1,117 +1,119 @@
-# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="👋" width="35" /> Hello, I'm Altamash Faraz!
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=Hey!+It's+Altamash+Faraz;I'm+a+Computer+Engineer;I+love+coding+and+building+things;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
-</div>
-
-<div align="center">
-</a>
-</div>
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"><b> About Me</b>
-
-<picture> <img align="right" src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/Right_Side.gif" width="200px"></picture>
-
-<br>
-
-- 🎓 **Computer Engineering Student** at **SVKM's Institute of Technology, Dhule**
-- 🚀 **Final Year Project**: Building a **Real-time Sign Language Translation System**
-- 💻 **Passionate Full Stack Developer** with expertise in **Python, Flask, Django**
-- 📧 **Reach me at**: [aarij.altamash2003@gmail.com](mailto:aarij.altamash2003@gmail.com)
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Connect with me </b>
-
-<p align="center">
-<a href="https://linkedin.com/in/altamashfaraz"><img src="https://img.shields.io/badge/-Altamash%20Faraz-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:aarij.altamash2003@gmail.com"><img src="https://img.shields.io/badge/-aarij.altamash2003@gmail.com-D14836?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
-</p>
-
-<br>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> **My Tech Arsenal**
-
 <div align="center">
 
-### **Languages & Frameworks**
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+# Altamash Faraz Aarij
 
-### **Frontend Development**
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
+### Software Developer | B.Tech in Computer Engineering '26
 
-### **Backend Development**
-<p>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/altamashfaraz)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aarij.altamash2003@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/altamash-faraz)
+[![Springer Paper](https://img.shields.io/badge/Springer_Paper-0073A8?style=for-the-badge&logo=springer&logoColor=white)](https://doi.org/10.1007/978-3-032-28346-7_32)
 
-### **Databases & Cloud**
-<p>
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-</p>
-
-### **Design & Development Tools**
-<p>
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" />
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?&style=for-the-badge&logo=Canva&logoColor=white" />
-</p>
-
-</div>
-<br>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## 💡 **Random Dev Quote**
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<div align="center">
-
-## 💖 **Thank you for visiting my profile!**
-
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
-
-### **"Code is like humor. When you have to explain it, it's bad." – Cory House**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+![Profile Views](https://komarev.com/ghpvc/?username=altamash-faraz&color=0e75b6&style=flat-square&label=PROFILE+VIEWS)
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Software%20Developer%20%2F%20SWE-success?style=flat-square)
 
 </div>
 
 ---
 
+### About Me
+
+B.Tech Computer Engineering graduate (2026) from **SVKM's Institute of Technology, Dhule** (CGPA: **7.32/10**) focused on building reliable software systems, backend services, and full-stack applications.
+
+- 💼 **Former Software Development Intern** at **Infosys Internship 4.0** (May – July 2024)
+- 🏆 **Best Paper Award Winner** at **S4SD-2025** & published researcher in **Springer Nature**
+- 🛠️ Experienced with **Python, C++, C, JavaScript, Django, Flask, React.js, Next.js**, and **PostgreSQL/MySQL**
+- 📍 Based in Dhule, Maharashtra, India | Open to entry-level Software Developer & Software Engineer roles
+
+---
+
+### Tech Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & APIs**  
+![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Databases & Libraries**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+**Tools & Deployment**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+---
+
+### Experience
+
+**Software Development Intern — Infosys Internship 4.0**  
+*Remote | May 2024 – July 2024*
+- Developed a full-stack visitor management application (**VisiOCR**) using **Django**, **PostgreSQL**, **OpenCV**, and **Tesseract OCR**.
+- Implemented automated Aadhaar ID data extraction (**95%+ accuracy**), dynamic QR code visitor pass generation, and downloadable PDF export functionality.
+- Deployed and maintained the application on **Render** with **99.9% uptime**.
+
+---
+
+### Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[SignWave](https://github.com/altamash-faraz/SignWave)** | Real-time communication platform with Indian Sign Language translation, speech-to-text support, and browser-based 3D avatar rendering. *(Winner of Best Paper Award, S4SD-2025)* | `Next.js` `Flask` `REST APIs` |
+| **[VisiOCR](https://github.com/altamash-faraz/visiOCR)** | OCR-powered visitor management system featuring automated Aadhaar ID extraction (95%+ accuracy), dynamic QR code passes, and PDF export. | `Django` `PostgreSQL` `OpenCV` `Tesseract OCR` |
+| **[AI-Resume-Screening](https://github.com/altamash-faraz/AI-Resume-Screening)** | Open-source automated resume screening application (MIT Licensed). | `Python` `NLP` |
+
+---
+
+### Publication & Achievements
+
+- 📄 **Published Research Paper:** *"Real-Time Indian Sign Language Recognition System Using Mediapipe and Dense Neural Networks"*  
+  Published in Springer Nature's *Smart and Sustainable Intelligent Systems* (Dec 2026) — [DOI: 10.1007/978-3-032-28346-7_32](https://doi.org/10.1007/978-3-032-28346-7_32)
+- 🏆 **Best Paper Award** — International Conference on Smart Systems for Sustainable Development (**S4SD-2025**), Dhule
+- 🎓 **Outstanding Attendance Achievement Certificate** for Academic Excellence (2023–2024 & 2024–2025)
+- 💻 **Hackathons:** UI-Hackathon (TECHNOCAVE 2025) & Code-O-Thon (TECHNOCAVE 2024)
+
+---
+
+### Selected Certifications
+
+- **Datacom Software Development Job Simulation** — Forage (Apr 2026)
+- **Skill Up: Next.js** & **JavaScript: Beginner to Advanced** — GeeksforGeeks
+- **Python Foundation Certification** — Infosys Springboard (Mar 2024)
+- **C Training** — Spoken Tutorial Project, IIT Bombay (Dec 2023, 75%)
+- **Git for Beginners**, **Complete Bootstrap & React Bootcamp**, **CSS & JavaScript Crash Course** — Udemy
+
+---
+
+### GitHub Stats
+
 <div align="center">
 
-**[⬆ back to top](#-hello-im-altamash-faraz)**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=altamash-faraz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=altamash-faraz&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
+---
+
+### Let's Connect
+
+- **Email:** [aarij.altamash2003@gmail.com](mailto:aarij.altamash2003@gmail.com)
+- **LinkedIn:** [linkedin.com/in/altamashfaraz](https://www.linkedin.com/in/altamashfaraz)
+
+> *"Always open to discussing software engineering roles, interesting projects, and open-source collaboration."*
